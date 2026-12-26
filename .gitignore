@@ -166,9 +166,3 @@ com_crashlytics_export_strings.xml
 crashlytics.properties
 crashlytics-build.properties
 fabric.properties
-
-# makepkg output
-aur/*/src/
-aur/*/pkg/
-aur/*/*.tar.gz
-aur/*/*.pkg.tar.zst

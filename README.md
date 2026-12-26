@@ -6,19 +6,6 @@ _studip-fuse_ uses the official Stud.IP REST API and authenticates via OAuth1, w
 Password-based login via the standard Stud.IP login (using HTTP Basic Auth `--login-method basic`) or Shibboleth (`--login-method shib`) is also possible.
 All connections to the university servers transporting the login data are made via HTTPS and your credentials will not be copied or distributed in any other way.
 
-> **About this fork:** upstream [N-Coder/studip-fuse](https://github.com/N-Coder/studip-fuse) has not been updated since 2020
-> and no longer runs on current Python. This fork ports it to Python ≥ 3.9 and current library versions
-> (aiohttp 3.8+, no `async_generator`/`async-exit-stack`/`pep487`/`cached_property`/`async-lru`/`setuptools-meta` shims)
-> and packages it for Arch Linux.
-> It also adds support for the Stud.IP JSON:API (`jsonapi.php/v1`), which replaces the legacy REST API (`api.php`) removed in Stud.IP 6.
-> The Nautilus plug-in targets the old Nautilus 3 extension API and has not been ported.
-
-# Installation on Arch Linux
-
-```bash
-pamac build studip-fuse   # needs AUR support enabled in pamac; or use any other AUR helper
-```
-
 ## Stud.IP 6 and newer (JSON:API)
 
 Stud.IP 6 removed the REST API (`api.php`) and the OAuth1 login this driver originally used.
@@ -177,8 +164,6 @@ or after a `git clone` of this repository and `cd`ing to that directory
 ```bash
 pip3 install --user .
 pip3 install --user --editable .
-python3 ./setup.py install --user
-python3 ./setup.py develop --user
 ```
 If you think anything regarding your installation broke, try running `pip3 uninstall studip-fuse` 
 until the package is no longer found and then reinstalling.
