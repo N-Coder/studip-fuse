@@ -1,5 +1,9 @@
 # Stud.IP FUSE driver
 
+> [!WARNING]
+> The code in this repository is old, unmaintained and no longer compatible with recent Python or Stud.IP versions.
+> See [PixelcrafterEXE/studip-fuse](https://github.com/PixelcrafterEXE/studip-fuse) for a newer version.
+
 _studip-fuse_ is a FUSE (file-system in user-space) driver that provides files from lectures in the course management tool Stud.IP on your computer.
 
 _studip-fuse_ uses the official Stud.IP REST API and authenticates via OAuth1, which will open a prompt in your browser on the first start.
